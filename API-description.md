@@ -94,7 +94,7 @@ This section is important because it outlines the concepts that you will later i
 :pencil2: Our API permits users to create, monitor and mark tasks completed. Our task management forum/board contains a list of groups on the left panel. The forum/board can contain 0 or more groups. When a group from the left panel is selected, it monitoring/task panel shows all the tasks the group still has to complete. The panel can contain 0 or more tasks. Users can create tasks or mark tasks completed under their own group/in the groups where they belong. A user has a profile, basic information and all the groups where they belong. The user history contains all the tasks the user is assigned to/belong to. 
 
 ![image](https://github.com/user-attachments/assets/87761013-59b9-4641-9643-4ea369c65c8c)
-*Diagram of the relations, we are not quite sure if we did this correctly, but this helped us to get an idea of what to do maybe 🗡️ *
+Diagram of the relations, we are not quite sure if we did this correctly, but this helped us to get an idea of what to do maybe
 
 ---
 
@@ -121,7 +121,7 @@ For example, some project management dashboard web application that could allow 
 Maybe some automated task notification system could use our API to monitor the status of all the tasks and send alerts to users that are part of a certain group or tagged to a certain task when the deadlines etc. are approaching or something like that. So the functionalities could be like sending reminders to users about tasks approaching their deadlines, notifying the user groups when a new task is created or assigned to them or informing the users about overdue tasks or when tasks are marked completed by other group members. The service could use the API by fetching all the pending tasks, group tasks, user details and all theupdates related to all the tasks. 
 
 ![image](https://github.com/user-attachments/assets/5c4213d7-2728-4bb1-92b9-bcb0f1ac1938)
-*An image of how the client interface could potentially look like *
+An image of how the client interface could potentially look like
 
 ## Related work
 <details>
@@ -140,13 +140,17 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ---
 
 
+:pencil2: Other similar API we found: [Google Tasks API](https://developers.google.com/tasks/reference/rest)
+Usage of the Google Tasks API (client example): [Google Tasks API example in TypeScript for Browser](https://github.com/Maxim-Mazurok/google-tasks-api-ts-example)
 
-:pencil2: 
+The Google Tasks API, provides functionalities for managing tasks and different task lists. It allows CRUD operations and uses standard HTTP methods over a RESTful interface, so it is classified as CRUD REST API. It supports create, read, update and delete operations and uses standard HTTP methods like GET, POST, PUT, PATCH, and DELETE operations. This API should be quite easy to integrate and be quite universally accessible. 
 
-**Other similar API's we found**
-[Task Management API](https://www.elastic.co/guide/en/elasticsearch/reference/current/tasks.html)
-[Task Manager API](https://developer.acronis.com/doc/tasks/v2/guide/index.html)
+The functionalities of the Google Tasks API:
+* users can create, retrieve, update and delete tasks
+* this API can be integrated seamlessly with Google's other services (Google Calendar, Google Assistant, for example)
+* should be secure and ensure that operations are protected and each request is authenticated properly
 
+Example client usage of this API is for example [Google Tasks API example in TypeScript for Browser](https://github.com/Maxim-Mazurok/google-tasks-api-ts-example) which has basic operations such as task creation and retriecval directly within a web browser. The client is utilizing TypeScript to interact with the Google Tasks API.
 
 ---
 
@@ -154,7 +158,9 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: We used ChatGPT (the free model) as a "tutor" for us when we needed it. We completed all the tasks first by ourselves, but then we asked from ChatGPT if we are on the right track regarding to the instructions for each task if we felt unsure or lost. We did not ask it to directly generate answers to each task and just copy paste everything it says. 
+
+We also asked ChatGPT to summarize long documentations we found so it was a bit easier for us to find out that which API is classified as what etc.
 
 ---
 
@@ -162,8 +168,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Setting up the environment|Hanna Malinen, Petra Vaaraniemi|2h| 
+|Overview|Hanna Malinen, Petra Vaaraniemi|0,5h| 
+|Main concepts and relations|Hanna Malinen, Petra Vaaraniemi|0,5h| 
+|API uses|Hanna Malinen, Petra Vaaraniemi|0,5h| 
+|Related work|Hanna Malinen, Petra Vaaraniemi|0,5h| 
