@@ -60,7 +60,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: The task management Web API offers different functionalities to help the users/teams manage all their tasks and time schedule, and more importantly, complete their tasks on-time. All the tasks are accessible to anyone in the company, but tasks can only be created by providing the credentials of a registered user. 
+
+This API could potentially exist, for example, as a part of some company's project management system or some schools group project management system where it is responsible for offering features to help complete all the needed tasks and projects on-time. For example, a certain team or a certain group could include their own task management window managed by the task management Web API.
 
 ---
 
@@ -89,7 +91,10 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: Our API permits users to create, monitor and mark tasks completed. Our task management forum/board contains a list of groups on the left panel. The forum/board can contain 0 or more groups. When a group from the left panel is selected, it monitoring/task panel shows all the tasks the group still has to complete. The panel can contain 0 or more tasks. Users can create tasks or mark tasks completed under their own group/in the groups where they belong. A user has a profile, basic information and all the groups where they belong. The user history contains all the tasks the user is assigned to/belong to. 
+![image](https://github.com/user-attachments/assets/87761013-59b9-4641-9643-4ea369c65c8c)
+![image](https://github.com/user-attachments/assets/5c4213d7-2728-4bb1-92b9-bcb0f1ac1938)
+
 
 ---
 
