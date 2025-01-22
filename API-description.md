@@ -141,7 +141,12 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: *Write your text here*
+:pencil2: 
+
+**Other similar API's we found**
+[Task Management API](https://www.elastic.co/guide/en/elasticsearch/reference/current/tasks.html)
+[Task Manager API](https://developer.acronis.com/doc/tasks/v2/guide/index.html)
+
 
 ---
 
