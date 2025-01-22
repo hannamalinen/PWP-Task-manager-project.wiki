@@ -92,8 +92,9 @@ This section is important because it outlines the concepts that you will later i
 ---
 
 :pencil2: Our API permits users to create, monitor and mark tasks completed. Our task management forum/board contains a list of groups on the left panel. The forum/board can contain 0 or more groups. When a group from the left panel is selected, it monitoring/task panel shows all the tasks the group still has to complete. The panel can contain 0 or more tasks. Users can create tasks or mark tasks completed under their own group/in the groups where they belong. A user has a profile, basic information and all the groups where they belong. The user history contains all the tasks the user is assigned to/belong to. 
-![image](https://github.com/user-attachments/assets/87761013-59b9-4641-9643-4ea369c65c8c)
 
+![image](https://github.com/user-attachments/assets/87761013-59b9-4641-9643-4ea369c65c8c)
+*Diagram of the relations, we are not quite sure if we did this correctly, but this helped us to get an idea of what to do maybe 🗡️ *
 
 ---
 
@@ -120,7 +121,7 @@ For example, some project management dashboard web application that could allow 
 Maybe some automated task notification system could use our API to monitor the status of all the tasks and send alerts to users that are part of a certain group or tagged to a certain task when the deadlines etc. are approaching or something like that. So the functionalities could be like sending reminders to users about tasks approaching their deadlines, notifying the user groups when a new task is created or assigned to them or informing the users about overdue tasks or when tasks are marked completed by other group members. The service could use the API by fetching all the pending tasks, group tasks, user details and all theupdates related to all the tasks. 
 
 ![image](https://github.com/user-attachments/assets/5c4213d7-2728-4bb1-92b9-bcb0f1ac1938)
-
+*An image of how the client interface could potentially look like *
 
 ## Related work
 <details>
