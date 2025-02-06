@@ -81,9 +81,18 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|**Users**|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
+|**Users**|||This model represents the users in the system|||
+|id|integer|primary key|unique identifier for user|unique|| 
+|name|string|can't be null|full name of the user|not unique|| 
+|email|string|can't be null|email of the user|unique|| 
+|password|string|can't be null|password of the user|not unique|| 
+|**Group**|||This model represents the groups in the system, groups include different users||| 
+|id|integer|primary key|unique identifier for group|unique|| 
+|name|string|can't be null|name of the group|not unique||
+|**UserGroup**|||This model represents all the rights etc users have in our system||| 
+|id|integer|primary key|unique identifier for user group|unique|| 
+|user_id|integer|foreign key|the ID of user|unique|| 
+|group_id|integer|foreign key|the ID of group the user is assigned to|unique|| 
 ||||||| 
 ||||||| 
 ||||||| 
