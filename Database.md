@@ -93,13 +93,22 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |id|integer|primary key|unique identifier for user group|unique|| 
 |user_id|integer|foreign key|the ID of user|unique|| 
 |group_id|integer|foreign key|the ID of group the user is assigned to|unique|| 
-||||||| 
-||||||| 
-||||||| 
-||||||| 
-||||||| 
+|role|string|can't be null|role of the user, e.g. user vs admin or read only|not unique|| 
+|**Task**|||Task containing stuff that needs to be done||| 
+|id|integer|primary key|unique identifier for task|unique|| 
+|description|text|can't be null|description of the task|can be unique|| 
+|status|integer|-|status of the task: completed/not completed|not unique|| 
+|title|string|can't be null|title of the task|can be unique||
+|usergroup_id|integer|foreign key|usergroup id, tells which group the task is assigned to|unique||
+|deadline|date|can be null|the deadline when the task should be completed|not unique||
+|created_at|datetime|can be null|when the task is created|not unique||
+|updated_at|datetime|can be null|when the task was updated the last time|not unique||
+|user_id|integer|foreign key|the user id of the user this task was assigned to|unique||
+|||||||
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+![image](https://github.com/user-attachments/assets/4721c030-8d21-44b1-aea6-75a9a463f7a1)
 
 ---
 
