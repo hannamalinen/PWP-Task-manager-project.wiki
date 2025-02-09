@@ -106,8 +106,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |||||||
 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
-![image](https://github.com/user-attachments/assets/4721c030-8d21-44b1-aea6-75a9a463f7a1)
+:pencil2: *A diagram presenting the relations*
+![image](https://github.com/user-attachments/assets/9fa8109b-ecf7-498f-862a-64d9aa1726a9)
 
 ---
 
