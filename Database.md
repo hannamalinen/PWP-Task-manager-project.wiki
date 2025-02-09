@@ -152,13 +152,21 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+We have used Free Student version of GitHub Copilot in our code editor while doing this task. We have asked help from Copilot to do the ONDELETE behavior and how to integrate that to our project. We also asked all the CURL commands to properly test our project in our computers. Copilot is also suggests lines of code when we start typing in the editor, sometimes we accepted the lines and went with the flow. Also, Copilot helped us with errors with datetime module, Copilot gave us this code snippet:
+
+deadline = datetime.strptime(request.json["deadline"], '%Y-%m-%dT%H:%M:%S')
+created_at = datetime.strptime(request.json["created_at"], '%Y-%m-%dT%H:%M:%S')
+updated_at = datetime.strptime(request.json["updated_at"], '%Y-%m-%dT%H:%M:%S')
+
+and we used that since we had no idea how to do that by ourselves.
+
 ---
 
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Database Design|Hanna Malinen, Anna Vaara, Petra Vaaraniemi, Oona Holma|2.5h| 
+|Database Implementation|Hanna Malinen, Anna Vaara, Petra Vaaraniemi, Oona Holma|8h| 
 |||| 
 |||| 
 |||| 
