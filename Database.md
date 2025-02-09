@@ -96,9 +96,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |role|string|can't be null|role of the user, e.g. user vs admin or read only|not unique|| 
 |**Task**|||Task containing stuff that needs to be done||| 
 |id|integer|primary key|unique identifier for task|unique|| 
-|description|text|can't be null|description of the task||| 
+|description|text|can't be null|description of the task|not unique|| 
 |status|integer|-|status of the task: completed/not completed|not unique|| 
-|title|string|can't be null|title of the task|||
+|title|string|can't be null|title of the task|not unique||
 |usergroup_id|integer|foreign key|usergroup id, tells which group the task is assigned to|unique||
 |deadline|date|can be null|the deadline when the task should be completed|not unique||
 |created_at|datetime|can be null|when the task is created|not unique||
