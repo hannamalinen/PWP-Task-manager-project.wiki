@@ -103,7 +103,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |deadline|date|can be null|the deadline when the task should be completed|not unique||
 |created_at|datetime|can be null|when the task is created|not unique||
 |updated_at|datetime|can be null|when the task was updated the last time|not unique||
-|user_id|integer|foreign key|the user id of the user this task was assigned to|unique||
 |||||||
 
 
