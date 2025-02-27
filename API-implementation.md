@@ -57,14 +57,14 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |UserItem       | /user/              | add user                     | POST                     |  is implemented           |
-|UserCollection       |              | get users                     | GET                     |  is implemented           |
+|UserCollection       | /users/             | get users                     | GET                     |  is implemented           |
 |GroupItem       | /group/             | create/add group                     | POST                     | is implemented            |
 |GroupMembers       | /group/<group_id>/members/             | get group members       | GET                     | is implemented            |
 |UserToGroup       | /group/<group_id>/user/             | add user to group                     | POST         | is implemented            |
 |TaskItem       | /task/<group_id:group_id>/             | add task to group                     | POST          | is implemented            |
 |TaskCollection       | /task/             | getting all the tasks        | GET                     | is implemented            |
-|GroupTaskCollection       |              | getting all the group tasks      | GET                     | is implemented            |
-|Resource Name 2       |              |                      |                      |             |
+|GroupTaskCollection       | /group/<group_id>/tasks/             | getting all the group tasks      | GET               | is implemented            |
+
 
 ---
 
