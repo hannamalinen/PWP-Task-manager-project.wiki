@@ -158,7 +158,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *Our API meets REST principles in different ways related to addressability, uniform interface and statelessness. Firstly, related to addressability, each resource in our API is addressable via unique URI - allowing potential clients to interact with specific resources directly. For instance, "/user/" gives the possibility to create new user, "/users/" gives access to view all the users, "/task/<group_id>/" gives access to assign a task for a group and "/group/<group_id>/members/" gives access to view all the members in a specific group. Related to uniform interface, our API uses standard HTTP methods like GET, POST, DELETE - we don't have a PUT method yet that could, for example, update user or task information, but that will be added to our API. Example of this could be, GET method in "/users/" that retrieves all the users or POST "/user/" where you can create a new user or DELETE to remove a resource like a task or group. Related to statelessness, when a POST request is sent to create a new task for example, all the necessary data must be included in the request body. *
 
 ---
 
