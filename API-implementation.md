@@ -56,14 +56,14 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|UserItem       | /user/              | add user                     | POST                     |  is implemented           |
-|UserCollection       | /users/             | get users                     | GET                     |  is implemented           |
-|GroupItem       | /group/             | create/add group                     | POST                     | is implemented            |
-|GroupMembers       | /group/<group_id>/members/             | get group members       | GET                     | is implemented            |
-|UserToGroup       | /group/<group_id>/user/             | add user to group                     | POST         | is implemented            |
-|TaskItem       | /task/<group_id:group_id>/             | add task to group                     | POST          | is implemented            |
-|TaskCollection       | /task/             | getting all the tasks        | GET                     | is implemented            |
-|GroupTaskCollection       | /group/<group_id>/tasks/             | getting all the group tasks      | GET               | is implemented            |
+|UserItem       | /api/user/              | add user                     | POST                     |  is implemented           |
+|UserCollection       | /api/users/             | get users                     | GET                     |  is implemented           |
+|GroupItem       | /api/group/             | create/add group                     | POST                     | is implemented            |
+|GroupMembers       | /api/group/<group_id>/members/             | get group members       | GET                     | is implemented            |
+|UserToGroup       | /api/group/<group_id>/user/             | add user to group                     | POST         | is implemented            |
+|TaskItem       | /api/task/<group_id:group_id>/             | add task to group                     | POST          | is implemented            |
+|TaskCollection       | /api/task/             | getting all the tasks        | GET                     | is implemented            |
+|GroupTaskCollection       | /api/group/<group_id>/tasks/             | getting all the group tasks      | GET               | is implemented            |
 
 
 ---
@@ -139,7 +139,7 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+:pencil2: *The functional tests helped us with API urls, to note that we are missing DELETE method, we missed blueprints and that we had to delete the database in tests so that it's not recreated on top of the existing database that is already in use.
 
 ---
 
@@ -158,7 +158,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Our API meets REST principles in different ways related to addressability, uniform interface and statelessness. Firstly, related to addressability, each resource in our API is addressable via unique URI - allowing potential clients to interact with specific resources directly. For instance, "/user/" gives the possibility to create new user, "/users/" gives access to view all the users, "/task/<group_id>/" gives access to assign a task for a group and "/group/<group_id>/members/" gives access to view all the members in a specific group. Related to uniform interface, our API uses standard HTTP methods like GET, POST, DELETE - we don't have a PUT method yet that could, for example, update user or task information, but that will be added to our API. Example of this could be, GET method in "/users/" that retrieves all the users or POST "/user/" where you can create a new user or DELETE to remove a resource like a task or group. Related to statelessness, when a POST request is sent to create a new task for example, all the necessary data must be included in the request body. *
+:pencil2: *Our API meets REST principles in different ways related to addressability, uniform interface and statelessness. Firstly, related to addressability, each resource in our API is addressable via unique URI - allowing potential clients to interact with specific resources directly. For instance, "/api/user/" gives the possibility to create new user, "/api/users/" gives access to view all the users, "/api/task/<group_id>/" gives access to assign a task for a group and "/api/group/<group_id>/members/" gives access to view all the members in a specific group. Related to uniform interface, our API uses standard HTTP methods like GET, POST, DELETE - we don't have a PUT method yet that could, for example, update user or task information, but that will be added to our API. Example of this could be, GET method in "/api/users/" that retrieves all the users or POST "/api/user/" where you can create a new user or DELETE to remove a resource like a task or group. Related to statelessness, when a POST request is sent to create a new task for example, all the necessary data must be included in the request body. *
 
 ---
 
