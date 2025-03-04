@@ -61,7 +61,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |GroupItem       | /api/group/, /api/group/<int:group_id>/  | create/add group, update group info, get group info     | POST, GET, PUT                     | is implemented            |
 |GroupMembers       | /api/group/<int:group_id>/members/             | get group members       | GET                     | is implemented            |
 |UserToGroup       | /api/group/<group_id>/user/             | add user to group                     | POST         | is implemented            |
-|TaskItem       | /api/task/<group_id:group_id>/             | add task to group, get task, update task   | POST, GET, PUT          | is implemented            |
+|TaskItem       | /api/task/<group_id:group_id>/, /api/task/<int:task_id>/             | add task to group, get task, update task   | POST, GET, PUT          | is implemented            |
 |TaskCollection       | /api/task/             | getting all the tasks        | GET                     | is implemented            |
 |GroupTaskCollection       | /api/group/<group_id>/tasks/             | getting all the group tasks      | GET               | is implemented            |
 
