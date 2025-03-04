@@ -56,12 +56,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|UserItem       | /api/user/              | add user                     | POST                     |  is implemented           |
-|UserCollection       | /api/users/             | get users                     | GET                     |  is implemented           |
-|GroupItem       | /api/group/             | create/add group                     | POST                     | is implemented            |
-|GroupMembers       | /api/group/<group_id>/members/             | get group members       | GET                     | is implemented            |
+|UserItem       | /api/user/, /api/user/<string:unique_user>/ | add user, update user info, delete user, get user info  | POST, GET, PUT, DELETE       |  is implemented           |
+|UserCollection       | /api/users/             | get all users                     | GET                     |  is implemented           |
+|GroupItem       | /api/group/, /api/group/<int:group_id>/  | create/add group, update group info, get group info     | POST, GET, PUT                     | is implemented            |
+|GroupMembers       | /api/group/<int:group_id>/members/             | get group members       | GET                     | is implemented            |
 |UserToGroup       | /api/group/<group_id>/user/             | add user to group                     | POST         | is implemented            |
-|TaskItem       | /api/task/<group_id:group_id>/             | add task to group                     | POST          | is implemented            |
+|TaskItem       | /api/task/<group_id:group_id>/             | add task to group, get task, update task   | POST, GET, PUT          | is implemented            |
 |TaskCollection       | /api/task/             | getting all the tasks        | GET                     | is implemented            |
 |GroupTaskCollection       | /api/group/<group_id>/tasks/             | getting all the group tasks      | GET               | is implemented            |
 
@@ -158,7 +158,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Our API meets REST principles in different ways related to addressability, uniform interface and statelessness. Firstly, related to addressability, each resource in our API is addressable via unique URI - allowing potential clients to interact with specific resources directly. For instance, "/api/user/" gives the possibility to create new user, "/api/users/" gives access to view all the users, "/api/task/<group_id>/" gives access to assign a task for a group and "/api/group/<group_id>/members/" gives access to view all the members in a specific group. Related to uniform interface, our API uses standard HTTP methods like GET, POST, DELETE - we don't have a PUT method yet that could, for example, update user or task information, but that will be added to our API. Example of this could be, GET method in "/api/users/" that retrieves all the users or POST "/api/user/" where you can create a new user or DELETE to remove a resource like a task or group. Related to statelessness, when a POST request is sent to create a new task for example, all the necessary data must be included in the request body. *
+:pencil2: Our API meets REST principles in different ways related to addressability, uniform interface and statelessness. Firstly, related to addressability, each resource in our API is addressable via unique URI - allowing potential clients to interact with specific resources directly. For instance, "/api/user/" gives the possibility to create new user, "/api/users/" gives access to view all the users, "/api/task/<group_id>/" gives access to assign a task for a group and "/api/group/<group_id>/members/" gives access to view all the members in a specific group. Related to uniform interface, our API uses standard HTTP methods like GET, POST, DELETE and PUT. Example of this could be, GET method in "/api/users/" that retrieves all the users or POST "/api/user/" where you can create a new user or DELETE to remove a resource like a task or group. Related to statelessness, when a POST request is sent to create a new task for example, all the necessary data must be included in the request body. 
 
 ---
 
@@ -246,16 +246,16 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: We all have Free Student Version of GitHub Copilot in our Visual Studio Code editor enabled. Mostly, the Copilot suggestes code when we start typing and sometimes we might accept it if it seems proper to that place. GitHub Copilot also helped us a lot to debug the issues in our Pytests we generated to test our API. We have commented the parts in the code, where Copilot helped. We copied the error messages to Copilot and asked what or where could be the issue why thing X is not working in the tests - and we also asked it to help us to create some logging for debugging the issues.  
 
 ---
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
+|**Student** | **Tasks**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Hanna||| 
+|Petra||| 
+|Oona||| 
+|Anna||| 
 
 
