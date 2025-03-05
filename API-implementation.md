@@ -56,14 +56,14 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|UserItem       | /api/user/, /api/user/<string:unique_user>/ | add user, update user info, delete user, get user info  | POST, GET, PUT, DELETE       |  is implemented           |
+|UserItem       | /api/user/, /api/user/<string:unique_user>/ | add user, get user info, update user info, delete user | POST, GET, PUT, DELETE       |  is implemented           |
 |UserCollection       | /api/users/             | get all users                     | GET                     |  is implemented           |
-|GroupItem       | /api/group/, /api/group/<int:group_id>/  | create/add group, update group info, get group info     | POST, GET, PUT                     | is implemented            |
+|GroupItem       | /api/group/, /api/group/<int:group_id>/  | create/add group, get group info, update group info, delete group | POST, GET, PUT, DELETE                    | is implemented            |
 |GroupMembers       | /api/group/<int:group_id>/members/             | get group members       | GET                     | is implemented            |
 |UserToGroup       | /api/group/<group_id>/user/             | add user to group                     | POST         | is implemented            |
-|TaskItem       | /api/task/<group_id:group_id>/, /api/task/<int:task_id>/             | add task to group, get task, update task   | POST, GET, PUT          | is implemented            |
+|TaskItem       | /group/<int:group_id>/task/, /task/<string:unique_task>/             | add task to group, get task, update task, delete task   | POST, GET, PUT, DELETE          | is implemented            |
 |TaskCollection       | /api/task/             | getting all the tasks        | GET                     | is implemented            |
-|GroupTaskCollection       | /api/group/<group_id>/tasks/             | getting all the group tasks      | GET               | is implemented            |
+|GroupTaskCollection       | /api/group/<group_id>/tasks/             | getting all the tasks of a group     | GET               | is implemented            |
 
 
 ---
