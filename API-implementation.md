@@ -60,7 +60,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |UserCollection       | /api/users/             | get all users                     | GET                     |  is implemented           |
 |GroupItem       | /api/group/, /api/group/<int:group_id>/  | create/add group, get group info, update group info, delete group | POST, GET, PUT, DELETE                    | is implemented            |
 |GroupMembers       | /api/group/<int:group_id>/members/             | get group members       | GET                     | is implemented            |
-|UserToGroup       | /api/group/<group_id>/user/             | add user to group                     | POST         | is implemented            |
+|UserToGroup       | /api/group/<group_id>/user/             | add user to group                     | POST, DELETE        | is implemented            |
 |TaskItem       | /group/<int:group_id>/task/, /task/<string:unique_task>/             | add task to group, get task, update task, delete task   | POST, GET, PUT, DELETE          | is implemented            |
 |TaskCollection       | /api/task/             | getting all the tasks        | GET                     | is implemented            |
 |GroupTaskCollection       | /api/group/<group_id>/tasks/             | getting all the tasks of a group     | GET               | is implemented            |
