@@ -199,6 +199,8 @@ Write a short rationale of how URL converters are used, including your thoughts 
 </summary>
 <bloquote>
 Write a short description of your JSON schemas, including key decision making for choosing how to validate each field. 
+JSON Schema is used classes User, Task, Group, UserGroup and it checks that the data is given in correct form, which prevents unexpected failures caused by incorrect requests.
+
 </bloquote>
 </details>
 
