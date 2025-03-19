@@ -199,14 +199,14 @@ Write a short rationale of how URL converters are used, including your thoughts 
 </summary>
 <bloquote>
 Write a short description of your JSON schemas, including key decision making for choosing how to validate each field. 
-JSON Schema is used classes User, Task, Group, UserGroup and it checks that the data is given in correct form, which prevents unexpected failures caused by incorrect requests.
+
 
 </bloquote>
 </details>
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: JSON Schema is used classes User, Task, Group, UserGroup and it checks that the data is given in correct form, which prevents unexpected failures caused by incorrect requests. It also helps to ensure that the data being stored in the database adheres to a format and structure we want. Each model has a json_schema method that defines the expected format and structure for that model.
 
 ---
 
