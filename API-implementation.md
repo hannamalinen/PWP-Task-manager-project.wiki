@@ -253,11 +253,12 @@ Explain your authentication scheme here. Describe the authentication requirement
 ---
 
 ## Resources allocation
-|**Student** | **Tasks**|**Estimated time**|
+|**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Hanna||| 
-|Petra||| 
-|Oona||| 
-|Anna||| 
+|||| 
+|||| 
+|||| 
+|||| 
+|||| 
 
 
