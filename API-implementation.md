@@ -255,10 +255,11 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Restful API implementation|||
+|List of implemented resources||| 
+|Basic implementation||| 
+|Restful API testing||| 
+|Rest conformance||| 
+ 
 
 
