@@ -64,7 +64,13 @@ Include a state diagram of your application, with all the application states. Ea
 :pencil2: *Draw here your state machine diagram*
 ![image](https://github.com/user-attachments/assets/ea1d6fdc-c7c1-451a-b687-99918a28fb49)
 
+User has collection link to UserCollection. There user can be added. It has link to User because it has User items. In UserItem User can be edited and deleted.  
 
+Group has similar implementation. It has collection link to GroupCollection and in there group can be added. GroupCollection has items from Group. In GroupItem Group can be edited and deleted.  
+
+Task also has collection called GroupTaskCollection and it has Task items. In GroupTaskItem again Task can be edited and deleted. Adding task happens with group_id. That is why Group has add-task link to GroupTaskCollection.  
+
+Then there is UserGroup which has foreign keys to User and Group and they are marked as up links. Task has foreign key to UserGroup so with the same logic up link goes from Task to UserGroup. UserToGroup has UserGroup item so that links them together. In UserToGroup UserGroup can be edited and deleted. Also user is added to group with group_id. That is why there is user-to-group link from Group to UserToGroup.
 
 ---
 ## Hypermedia implementation 
