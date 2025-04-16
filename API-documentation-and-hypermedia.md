@@ -180,9 +180,9 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+:pencil2: <em>[Put the link to your API documentation here](https://github.com/hannamalinen/PWP-Task-manager-project/blob/main/task-manager.yml)</em>
 
-
+That works with swagger editor: https://editor.swagger.io/
 ---
 
 ## Use of AI
@@ -190,13 +190,14 @@ For all resources you must cover:
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+GitHub Copilot automatically "suggested" code lines while making the documentation and we accepted the suggestions if they were something we were going to do/seemed ok.
 
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Hypermedia design|Petra Vaaraniemi|| 
+|Hypermedia implementation||| 
+|Documentation|Hanna Malinen|4h| 
 |||| 
