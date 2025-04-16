@@ -197,7 +197,7 @@ GitHub Copilot automatically "suggested" code lines while making the documentati
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Hypermedia design|Petra Vaaraniemi|| 
+|Hypermedia design|Petra Vaaraniemi|9h| 
 |Hypermedia implementation||| 
 |Documentation|Hanna Malinen|4h| 
 |Previous fixes from earlier DLs and started the hypermedia implementation|Anna Vaara|17h| 
