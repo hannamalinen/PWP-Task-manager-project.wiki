@@ -204,8 +204,9 @@ GitHub Copilot automatically "suggested" code lines while making the documentati
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Hypermedia design|Petra Vaaraniemi|9,5h| 
-|Hypermedia implementation||| 
+|Hypermedia implementation|Oona Holma|8h| 
 |Documentation|Hanna Malinen|4h| 
 |Previous fixes from earlier DLs and started the hypermedia implementation|Anna Vaara|17h| 
 |Exercise 3 (cPouta and Rahti -part)|Hanna Malinen|24h|
 |Exercise 3 (cPouta and Rahti -part)|Petra Vaaraniemi|24h|
+|Exercise 3 (cPouta and Rahti -part)|Oona Holma|17h|
