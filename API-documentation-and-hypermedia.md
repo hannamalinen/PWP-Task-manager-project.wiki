@@ -201,3 +201,4 @@ GitHub Copilot automatically "suggested" code lines while making the documentati
 |Hypermedia implementation||| 
 |Documentation|Hanna Malinen|4h| 
 |Previous fixes from earlier DLs and started the hypermedia implementation|Anna Vaara|17h| 
+|Exercise 3 (cPouta and Rahti -part)|Hanna Malinen|24h|
