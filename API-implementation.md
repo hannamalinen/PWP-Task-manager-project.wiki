@@ -255,7 +255,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Restful API implementation|Petra Vaaraniemi, Hanna Malinen|25h|
+|Restful API implementation|Petra Vaaraniemi, Hanna Malinen, Anna Vaara, Oona Holma|30h|
 |List of implemented resources|Hanna Malinen|0,5h|  
 |Restful API testing|Hanna Malinen, Petra Vaaraniemi, Anna Vaara, Oona Holma|30h| 
 |Rest conformance|Hanna Malinen|0,5h| 
