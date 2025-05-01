@@ -88,6 +88,20 @@ Provide a use case diagram of your application. For each case, specify which is 
 ![image](https://github.com/user-attachments/assets/e01c30a6-690e-49e5-b1ce-99963d92b235)
 The user of the client can create or delete groups, create or delete users and add users to existing groups. The user can create, edit, delete and view created tasks and mark tasks as completed. The tasks are created straightly to a certain group. 
 
+|**Functionality** | **Task manager API resource**|**Endpoints**|
+|:------: |:----------:|:----------------:|
+|Create/delete groups|GroupCollection, GroupItem|POST /api/groups/, DELETE /api/groups/<group_id>/| 
+|Create/delete users|UserCollection, UserItem|POST /api/users/, DELETE /api/users/<user_id>/| 
+|Add/remove group users|UserToGroup|POST, DELETE /api/groups/<group_id>/user/| 
+|Create/edit/delete/view tasks|GroupTaskCollection, GroupTaskItem|POST, PUT, DELETE, GET /api/groups/<group_id>/tasks/|
+|Mark task completed|GroupTaskItem|PUT /api/groups/<group_id>/tasks/<unique_task>/| 
+|View group members of group|GroupMembers|GET /api/groups/<group_id>/members/|
+|View all users|UserCollection|GET /api/users/|
+|View a spesific group|GroupItem|GET /api/groups/<group_id>/|
+||||
+||||
+||||
+
 ---
 
 
