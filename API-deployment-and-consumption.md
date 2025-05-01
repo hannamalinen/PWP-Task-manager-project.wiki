@@ -108,7 +108,13 @@ Draw a diagram of the client layout. Students can use any software they want to 
 ---
 
 :pencil2: *Add your diagrams here*
-![image](https://github.com/user-attachments/assets/4186a91d-c069-4722-938d-7bba840c38e6)
+Main page sketch:
+![image](https://github.com/user-attachments/assets/3f8c91ee-f8b5-4c08-acfb-e924d5efe7be)
+Control page sketch:
+![image](https://github.com/user-attachments/assets/08da5202-2825-485e-9212-690d2e45dccc)
+Group page sketch:
+![image](https://github.com/user-attachments/assets/f9ef1502-56e5-421d-9a6b-e60df06267e3)
+
 
 
 ---
