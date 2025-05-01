@@ -84,9 +84,10 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
-![image](https://github.com/user-attachments/assets/e01c30a6-690e-49e5-b1ce-99963d92b235)
-The user of the client can create or delete groups, create or delete users and add users to existing groups. The user can create, edit, delete and view created tasks and mark tasks as completed. The tasks are created straightly to a certain group. 
+:pencil2: The user of the client can create, view or delete groups, create or delete users and add users to existing groups and view all users when users are being assigned to group. The user can create, edit, delete and view created tasks. The tasks are created straightly to a certain group. 
+
+![image](https://github.com/user-attachments/assets/849ed136-a0f5-42f4-85b2-2f85c53097ee)
+
 
 |**Functionality** | **Task manager API resource**|**Endpoints**|
 |:------: |:----------:|:----------------:|
