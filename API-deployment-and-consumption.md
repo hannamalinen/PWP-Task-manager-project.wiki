@@ -365,8 +365,8 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Client description|Hanna Malinen|| 
+|Client implementation|Anna Vaara, Hanna Malinen|| 
+|Auxiliary service creation|Petra Vaaraniemi|| 
 |||| 
 |||| 
