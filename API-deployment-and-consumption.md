@@ -213,7 +213,13 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: Our auxiliary service is for sending email notifications when task has been marked as completed and when deadline is approaching. It sends notification if there is three or less days until deadline. This service has its own API and interaction between main and email API happens through API requests.  
+
+Goal of this notification service is to improve the user experience as by notifying the user about task statuses without checking the application all the time. This makes application easier to use and ensures that important deadlines won't be missed.  
+
+As said before, APIs communicate via API requests but this happens mainly in GroupTaskItem resource's put method. If the status value is changed to 1 which means completed it makes post request to the notification API. Both APIs have to be running in order this to succeed. Deadline notification was also implemented to this put method in the beginning but then we noticed that it obviously alerts only when deadline is edited and it happens to be in three days. So we created a script for checking the deadlines but we didn't manage to make it automatic but there could be some timer to run the script for example once a day. So basically at the moment, deadline notification works when task deadline is updated and when script is run manually.  
+
+Notification service is implemented separately because sending emails can be time consuming and if sending emails fail it won't interfere main API. User experience will be much better when the main API works smoothly as possible.
 
 ---
 
