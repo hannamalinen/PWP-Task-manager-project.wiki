@@ -143,7 +143,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: I think that in the beginning exercises were fun and very informative but when nearing the end they started to be very confusing. Everything didn't work like they were presented in instructions and I had to look elsewhere for help. Also the project felt like it could have been easier to do alone since it was so hard to divide tasks between group members and it made the working with project slower. On the other hand, it also reduced as everyone had responsibility for the project. Also in some exercises there were parts where we needed to ask for some file from teachers. I didn't like that because it slowed down completing tasks. That was annoying because if I stayed stuck in the first task and finally got it working and then I noticed that in the next task I need to wait for some file. I didn't like exercise 3 either because it had to be completed with the group because that again was hard to divide between group members. However, I liked all the other exercises and I think I learned a lot from this course. 
 
 ---
 
