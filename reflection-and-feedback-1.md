@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: Hanna Malinen
 
 ---
 ## Future Work
@@ -67,7 +67,25 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+
+Task Manager API improvements:
+-------------------------------
+- the documentation could have been made better like instructed in the exercise. This was already discussed in the DL4 meeting but we did not have time to make this better - now it's just a YAML file that you need to manually paste to Swagger Editor etc.
+- better test coverage for the API (all the endpoints, message codes, use cases)
+- more complex, more features
+
+Client improvements:
+--------------------
+- make the GUI more complex/advanced, more features (like tagging tasks, priority for tasks, assigning task to certain people, watcher -feature to monitor other people's tasks etc)
+- maybe utilize some other API? not sure what though
+- ensure all the error messages are properly sent
+- ensure invalid API paths etc operations are not possible 
+- could tests be created for client somehow?
+
+Auxiliary service improvements:
+- GUI for auxiliary service (select which notifications you would like to receive etc)
+- more features to the auxiliary service
 
 ---
 
@@ -87,7 +105,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: I would have prioritized to participate to the exercise sessions in the beginning of the course to get a better idea of the project structure earlier, since all of these concepts were new for me in practise, now I just skipped those due to work... If we would have had a better idea of the project structure in the beginning, a distribution of workload could have probably done better. Also, our way of working wasn't maybe the most optimal, since when one person was doing something (like the API or database or something), the others could not really do much at that time since we wanted to have only working versions of our project in the GitHub repository and sometimes the one person working migth have worked many days straight and others really did not know what to do that time... So maybe own branches to everyone, better version control, better communication and distribution of tasks could have helped a lot. 
 
 ---
 
@@ -108,7 +126,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: In the beginning, the main difficulty for me was to understand the project in big picture, since APIs and clients were not familiar to me. I understood that API is something between the client but that was it. I would say that while building the API, the most difficult thing was to think all the resources we actually need for every use case we had planned. While making pytests for our API, we discovered several resources (or methods actually) we had forgotten to implement, and then we just implemented them. Maybe some sketching with paper and pen would have helped more. React.js and CSS were new to us, so that was also a little hard at first. Then it become quite easy tool to use quite quickly when I played around all the features while building the GUI for the client. So, to conclude, understanding the big picture and how to implement everything was the hardest thing in this whole project, and the easiest thing was to ideate our project and play around with client GUI.
 
 ---
 
@@ -128,7 +146,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: In my opinion, this project would be better to implement in pairs or groups of 3, since I feel like there wasn't always enough things to do for four people - or maybe that was just our poor distribution of workload (but to be honest, when you haven't done these things before it's really hard to allocate tasks equally between the whole group).
 
 ---
 
@@ -138,12 +156,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+I did not use AI to make this reflection/feedback.
+
 ---
 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+|Refletion & feedback|15-30min|| 
 |||| 
 |||| 
 |||| 
