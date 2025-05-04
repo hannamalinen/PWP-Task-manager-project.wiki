@@ -67,8 +67,23 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+### Task Manager API improvements
+- Currently anyone can use the API so there could be some authentication system, this makes it more secure
+- Error handling could always be better, better information about errors and check that every possible error is handled, makes developer work easier
+- Adding sorting functionality, tasks could be sorted by specific information, improves APIs usability 
+- Adding automation for checking deadlines script, so you don't have to run it manually
 
+### Client improvements
+- Making GUI working more in real time because at the moment it doesn't always update everything, makes user experience better
+- Making GUI even more beautiful and easy to use, again GUI is more pleasant to use
+- Making validation for inputs so errors could be minimized, then there is much smaller probability application to crash
+- More feedback on the GUI if for example input is wrong or if some action fails, it is easier user to use client correctly
+- GUI could also have basic instructions visible, this makes usage of client easier
+- Here also could be sorting possibility for tasks and maybe functionality for searching them, it would be easier to find tasks
+- Making accounts to users and they could log in, this would make system more complete and it could be really used in real life
+
+Email service could be also more complex and send email for example if you were added to group or task
 ---
 
 ## Lessons learnt
@@ -87,7 +102,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: I would have made the project from the very beginning follow the right structure. I think we should have discussed better and distributed work load evenly. Everything felt so difficult in the beginning and I didn't even know what API is so now it would be much easier to start developing it. Also attending exercise sessions certainly wouldn't have been worst idea but I had other time consuming courses so I didn't go to them. However, I think we managed quite ok considering that initially I had no idea about whole topic.
 
 ---
 
