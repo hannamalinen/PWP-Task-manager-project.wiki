@@ -158,7 +158,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+|Reflection and feedback|1h|| 
 |||| 
 |||| 
 |||| 
