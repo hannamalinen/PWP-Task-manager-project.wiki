@@ -43,12 +43,11 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 # Analysis and reflection
 
 ## Student name
-Oona Holma
 ---
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: Oona Holma
 
 ---
 ## Future Work
