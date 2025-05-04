@@ -372,7 +372,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Client description|Hanna Malinen|| 
-|Client implementation|Anna Vaara, Hanna Malinen|| 
+|Client implementation|Anna Vaara, Hanna Malinen, Oona Holma|| 
 |Auxiliary service description|Petra Vaaraniemi|2h| 
 |Auxiliary service implementation|Petra Vaaraniemi|15h| 
 |||| 
