@@ -102,7 +102,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: I would have made the project from the very beginning follow the right structure. I think we should have discussed better and distributed work load evenly. Everything felt so difficult in the beginning and I didn't even know what API is so now it would be much easier to start developing it. Also attending exercise sessions certainly wouldn't have been worst idea but I had other time consuming courses so I didn't go to them. However, I think we managed quite ok considering that initially I had no idea about whole topic.
+:pencil2: I would have made the project from the very beginning follow the right structure. I think we should have discussed better and distributed work load evenly. Everything felt so difficult in the beginning and I didn't even know what API is so now it would be much easier to start developing it. Also attending exercise sessions certainly wouldn't have been worst idea but I had other time consuming courses so I didn't go to them. Group working in the beginning was not optimal because one did shared the screen and others just watched. Later we did it independently by turns but that wasn't either very optimal. So we should have done everything in some other way but I am not sure how because it felt veri difficult to divide tasks among 4 people. However, I think we managed quite ok considering that initially I had no idea about whole topic.
 
 ---
 
@@ -123,7 +123,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: Most difficult thing to understand for me was hypermedia. At first I didn't even understand the diagram and I spend too much time only figuring it out. Then I didn't really know how to implement it even though I did the exercises. It was just so hard to understand. Easiest was to create the Task Manager API I understood it quite well I think because exercises about creating API were good and I learned from them. So all the basic structure, database, resources and URLs and testing API requests with Postman was quite easy and fun. All the deadlines went quite good even though I was very critical all the time about our project. Also email service was fun to implement. It was the best feeling when something started working.
 
 ---
 
