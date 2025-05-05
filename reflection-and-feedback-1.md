@@ -166,7 +166,7 @@ I did not use AI to make this reflection/feedback.
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|Refletion & feedback|15-30min|| 
+|Refletion & feedback|45min|| 
 |||| 
 |||| 
 |||| 
