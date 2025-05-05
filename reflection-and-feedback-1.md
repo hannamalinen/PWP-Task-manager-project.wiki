@@ -74,6 +74,8 @@ Task Manager API improvements:
 - the documentation could have been made better like instructed in the exercise. This was already discussed in the DL4 meeting but we did not have time to make this better - now it's just a YAML file that you need to manually paste to Swagger Editor etc.
 - better test coverage for the API (all the endpoints, message codes, use cases)
 - more complex, more features
+- authentication in use to the API, figure out how to distribute API keys
+- ensure better error handling and ensure all the cases are covered
 
 Client improvements:
 --------------------
@@ -82,6 +84,7 @@ Client improvements:
 - ensure all the error messages are properly sent
 - ensure invalid API paths etc operations are not possible 
 - could tests be created for client somehow?
+- authentication, accounts for users and logging in/out feature to the client
 
 Auxiliary service improvements:
 - GUI for auxiliary service (select which notifications you would like to receive etc)
@@ -146,7 +149,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: In my opinion, this project would be better to implement in pairs or groups of 3, since I feel like there wasn't always enough things to do for four people - or maybe that was just our poor distribution of workload (but to be honest, when you haven't done these things before it's really hard to allocate tasks equally between the whole group).
+:pencil2: In my opinion, this project would be better to implement in pairs or maximum of groups of 3, since I feel like there wasn't always enough things to do for four people - or maybe that was just our poor distribution of workload (but to be honest, when you haven't done these things before it's really hard to allocate tasks equally between the whole group). At the same time, we had a course "Distributed Systems" where prompt engineering was taught. Maybe on this course, the use of AI-powered co-programming tools (like GitHub copilot that's free for uni students) could be encouraged to use, since that's the future - and maybe require more complex projects from students when AI Co-programmers are allowed. I felt like I learned a lot on Distributed Systems -course despite the fact I used co-pilot for programming, since I didn't have to stress about the manual coding stuff and I got to focus on building the actual distributed system itself.
 
 ---
 
