@@ -83,7 +83,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 - Here also could be sorting possibility for tasks and maybe functionality for searching them, it would be easier to find tasks
 - Making accounts to users and they could log in, this would make system more complete and it could be really used in real life
 
-Email service could be also more complex and send email for example if you were added to group or task
+Email service could be also more complex and send email for example if you were added to group or task  
+
 ---
 
 ## Lessons learnt
@@ -102,7 +103,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: I would have made the project from the very beginning follow the right structure. I think we should have discussed better and distributed work load evenly. Everything felt so difficult in the beginning and I didn't even know what API is so now it would be much easier to start developing it. Also attending exercise sessions certainly wouldn't have been worst idea but I had other time consuming courses so I didn't go to them. Group working in the beginning was not optimal because one did shared the screen and others just watched. Later we did it independently by turns but that wasn't either very optimal. So we should have done everything in some other way but I am not sure how because it felt veri difficult to divide tasks among 4 people. However, I think we managed quite ok considering that initially I had no idea about whole topic.
+:pencil2: I would have made the project from the very beginning follow the right structure. I think we should have discussed better and distributed work load evenly. Everything felt so difficult in the beginning and I didn't even know what API is so now it would be much easier to start developing it. Also attending exercise sessions certainly wouldn't have been worst idea but I had other time consuming courses so I didn't go to them. Group working in the beginning was not optimal because one did shared the screen and others just watched. Later we did it independently by turns but that wasn't either very optimal. So we should have done everything in some other way but I am not sure how because it felt very difficult to divide tasks among 4 people. However, I think we managed quite ok considering that initially I had no idea about whole topic.
 
 ---
 
@@ -143,7 +144,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: I think that in the beginning exercises were fun and very informative but when nearing the end they started to be very confusing. Everything didn't work like they were presented in instructions and I had to look elsewhere for help. Also the project felt like it could have been easier to do alone since it was so hard to divide tasks between group members and it made the working with project slower. On the other hand, it also reduced as everyone had responsibility for the project. Also in some exercises there were parts where we needed to ask for some file from teachers. I didn't like that because it slowed down completing tasks. That was annoying because if I stayed stuck in the first task and finally got it working and then I noticed that in the next task I need to wait for some file. I didn't like exercise 3 either because it had to be completed with the group because that again was hard to divide between group members. However, I liked all the other exercises and I think I learned a lot from this course. 
+:pencil2: I think that in the beginning exercises were fun and very informative but when nearing the end they started to be very confusing. Everything didn't work like they were presented in instructions and I had to look elsewhere for help. Also the project felt like it could have been easier to do alone since it was so hard to divide tasks between group members and it made the working with project slower. On the other hand, working as a group reduced stress as everyone had responsibility for the project. Also in some exercises there were parts where we needed to ask for some file from teachers. I didn't like that because it slowed down completing tasks. That was annoying because if I stayed stuck in the first task and finally got it working and then I noticed that in the next task I need to wait for some file. I didn't like exercise 3 either because it had to be completed with the group because that again was hard to divide between group members. However, I liked all the other exercises and I think I learned a lot from this course. Now I know how to do my own API. 
 
 ---
 
