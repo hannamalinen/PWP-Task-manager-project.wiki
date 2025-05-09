@@ -46,8 +46,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 ---
 
 
-
-:pencil2: *Write the name of the student that wrote this section*
+Anna Vaara
 
 ---
 ## Future Work
@@ -59,16 +58,26 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 <bloquote>
 Explain how you would improve your RESTful API and your client application. Try to develop the ideas, and explain why each improvement is needed
 
+
+
+
 </bloquote>
 
 </details>
 
 ---
 
+API DESIGN
+Maybe I would add some features more, like use the many-to-many databases more. Right now we have the many-to-many in UserGroup, but we could utilize that much more. For example, we only assign a task for group, but to improve this more, we could assign tasks for specific user in a group. That would make the API more complex and better. Also, there could be a user identification -> the api works in certain users perspective, and the different tools and others scales based on that. For example, the user has more rights and can edit and delete tasks when they are admin, than when the role is only a member. Overall, this feature would need much more time and changes to the databases. When thinking about the tasks, it has a join to the usergroup, but it's not used. These are features we decided not to do, because we started to run out of time.
 
+AUTHENTICATION
+Now, there is none authentication for the user. If developing this further, this would be needed. Open page is not safe to use and everyone can access and modify the tasks.
 
-:pencil2: *Write here your text*
+CLIENT
+The client pages could be clearer and have a smoother flow between. The pages could be more specific, so it is easier to navigate between them. Main page could have more features, now it just shows the group names. User can choose preferred theme, which is nice add to our client.
 
+HYPERMEDIA
+We did not implement the hypermedia, which could ease our process when implementing the client. Hypermedia makes the API more flexible and we would not need to put all addresses separately. Now, without it, the changes in code can easily break the API.
 ---
 
 ## Lessons learnt
