@@ -78,6 +78,7 @@ The client pages could be clearer and have a smoother flow between. The pages co
 
 HYPERMEDIA
 We did not implement the hypermedia, which could ease our process when implementing the client. Hypermedia makes the API more flexible and we would not need to put all addresses separately. Now, without it, the changes in code can easily break the API.
+
 ---
 
 ## Lessons learnt
@@ -95,8 +96,7 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-:pencil2: *Write here your text*
+Now it would be much easier to start the process, when having some knowledge of this. The process was a bit rocky, when learning something new and trying to implement that in the same time. I would start from having a very clear idea of the implementation, like what models do I have, how they discuss with each other and making the API 
 
 ---
 
