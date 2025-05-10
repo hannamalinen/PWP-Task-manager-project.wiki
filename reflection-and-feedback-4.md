@@ -98,7 +98,7 @@ Discuss in this section the things that you would have done differently if you s
 
 Now it would be much easier to start the process, when having some knowledge of this. The process was a bit rocky, when learning something new and trying to implement that in the same time. I would start from having a very clear idea of the implementation, like what models do I have, how they discuss with each other and making the API more flexible?
 
-Also, really important is to divide the work between each other clearly - now it was hard to proceed with tasks, if someone did one detail and it was not ready, others could not do a much. Maybe own branch to everyone would make the project more effective.
+Also, really important is to divide the work between each other clearly - now it was hard to proceed with tasks, if someone did one detail and it was not ready, others could not do a much. Maybe own branch to everyone would make the project more effective. Also, we did first in very ineffective way the projects - one did the project and shared the screen, and others view the screen and watches what is happening. 
 
 ---
 
@@ -120,7 +120,10 @@ Comment where you encountered the main difficulties while doing your project wor
 ---
 
 Hardest:
-We encountered some difficulties in the models implementation. 
+We encountered some difficulties in the models implementation. The many-to-many relationship as earlier mentioned, confused us many times. I am not sure if I recall right, that there was one example in the second exercise and not much examples later, only about the one-to-one/one-to-many databases.
+
+I think the grading sessions were so important. Because all of us did this the first time, we simply did not have knowledge of this topic. When we get comments and improvement ideas, it motivates to continue and make the project even better.
+and but I think those really comes in handy if really wanting to do complex 
 
 Easiest part was to implement the client.
 ---
@@ -148,6 +151,8 @@ I really liked how the grading criteria was easily seen and it helped the proces
 Myself, I did not take a big part of the authentication part (where we used pouta), but I definitely understood that it was really though to get working. Plus, I don't have idea how we should add that part to our project. It kinda felt really separated from earlier exercises? 
 
 I think that the first three exercises really complimented each other. When I am thinking those in retrospect, those worked well, because we (should) have had a "clear" idea what our database model is and start building that vision.
+
+The F2F meetings were really good and I really liked them. We could ask if something was unclear, rather than reading a feedback and misunderstanding everything. 
 
 
 ---
