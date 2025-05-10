@@ -168,8 +168,8 @@ I have used the Microsoft Copilot in assignments and especially in the last task
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|Doing the tests||| 
-|||| 
-|||| 
-|||| 
+|Doing the tests||6h| 
+|Reflection and feedback||1h| 
+|Implementing the client||| 
+|Using linting tools||| 
 |||| 
