@@ -96,7 +96,9 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-Now it would be much easier to start the process, when having some knowledge of this. The process was a bit rocky, when learning something new and trying to implement that in the same time. I would start from having a very clear idea of the implementation, like what models do I have, how they discuss with each other and making the API 
+Now it would be much easier to start the process, when having some knowledge of this. The process was a bit rocky, when learning something new and trying to implement that in the same time. I would start from having a very clear idea of the implementation, like what models do I have, how they discuss with each other and making the API more flexible?
+
+Also, really important is to divide the work between each other clearly - now it was hard to proceed with tasks, if someone did one detail and it was not ready, others could not do a much. Maybe own branch to everyone would make the project more effective.
 
 ---
 
@@ -117,7 +119,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+Because almost everything was new to me, sometimes it was hard to recognize if it is the lack of knowledge, or lack of instructions. I do not know if some assignments expected prior knowledge (I am not referring to programming languages etc), but sometimes I felt really stupid with the instructions. For example, the hypermedia part was really hard to understand, plus there wasn't much information or help on that in internet. 
 
 ---
 
@@ -145,7 +147,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+I have used the Microsoft Copilot in assignments and especially in the last task, where deploying the client.
 
 ---
 
