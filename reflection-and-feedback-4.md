@@ -119,8 +119,10 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-Because almost everything was new to me, sometimes it was hard to recognize if it is the lack of knowledge, or lack of instructions. I do not know if some assignments expected prior knowledge (I am not referring to programming languages etc), but sometimes I felt really stupid with the instructions. For example, the hypermedia part was really hard to understand, plus there wasn't much information or help on that in internet. 
+Hardest:
+We encountered some difficulties in the models implementation. 
 
+Easiest part was to implement the client.
 ---
 
 ## Comments about the course
@@ -139,7 +141,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+Because almost everything was new to me, sometimes it was hard to recognize if it is the lack of knowledge, or lack of instructions. I do not know if some assignments expected prior knowledge (I am not referring to programming languages etc), but sometimes I felt really stupid with the instructions. For example, the hypermedia part was really hard to understand, plus there wasn't much information or help on that in internet. Also, that part kind of felt Still, I think that the database exercises were well informed and had all the needed information in there. Api implementation part was also clear!
+
+I really liked how the grading criteria was easily seen and it helped the process to do right things to our project.
+
+Myself, I did not take a big part of the authentication part (where we used pouta), but I definitely understood that it was really though to get working. Plus, I don't have idea how we should add that part to our project. It kinda felt really separated from earlier exercises? 
+
+I think that the first three exercises really complimented each other. When I am thinking those in retrospect, those worked well, because we (should) have had a "clear" idea what our database model is and start building that vision.
+
 
 ---
 
@@ -154,7 +163,7 @@ I have used the Microsoft Copilot in assignments and especially in the last task
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+|Doing the tests||| 
 |||| 
 |||| 
 |||| 
