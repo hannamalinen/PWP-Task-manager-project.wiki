@@ -70,14 +70,17 @@ Explain how you would improve your RESTful API and your client application. Try 
 API DESIGN
 Maybe I would add some features more, like use the many-to-many databases more. Right now we have the many-to-many in UserGroup, but we could utilize that much more. For example, we only assign a task for group, but to improve this more, we could assign tasks for specific user in a group. That would make the API more complex and better. Also, there could be a user identification -> the api works in certain users perspective, and the different tools and others scales based on that. For example, the user has more rights and can edit and delete tasks when they are admin, than when the role is only a member. Overall, this feature would need much more time and changes to the databases. When thinking about the tasks, it has a join to the usergroup, but it's not used. These are features we decided not to do, because we started to run out of time.
 
+
 AUTHENTICATION
 Now, there is none authentication for the user. If developing this further, this would be needed. Open page is not safe to use and everyone can access and modify the tasks.
 
 CLIENT
-The client pages could be clearer and have a smoother flow between. The pages could be more specific, so it is easier to navigate between them. Main page could have more features, now it just shows the group names. User can choose preferred theme, which is nice add to our client.
+The client pages could be clearer and have a smoother flow between. The pages could be more specific, so it is easier to navigate between them. Main page could have more features, now it just shows the group names. User can choose preferred theme, which is nice add to our client. 
+
+Our client does not update automatically when editing/deleting tasks, so fixing that would improve our client a much.
 
 HYPERMEDIA
-We did not implement the hypermedia, which could ease our process when implementing the client. Hypermedia makes the API more flexible and we would not need to put all addresses separately. Now, without it, the changes in code can easily break the API.
+We did not implement the hypermedia, which could ease our process when implementing the client. Hypermedia makes the API more flexible and we would not need to put all addresses separately. Now, without it, the changes in code can easily break our system.
 
 ---
 
@@ -122,8 +125,7 @@ Comment where you encountered the main difficulties while doing your project wor
 Hardest:
 We encountered some difficulties in the models implementation. The many-to-many relationship as earlier mentioned, confused us many times. I am not sure if I recall right, that there was one example in the second exercise and not much examples later, only about the one-to-one/one-to-many databases.
 
-I think the grading sessions were so important. Because all of us did this the first time, we simply did not have knowledge of this topic. When we get comments and improvement ideas, it motivates to continue and make the project even better.
-and but I think those really comes in handy if really wanting to do complex 
+
 
 Easiest part was to implement the client.
 ---
@@ -144,16 +146,19 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-Because almost everything was new to me, sometimes it was hard to recognize if it is the lack of knowledge, or lack of instructions. I do not know if some assignments expected prior knowledge (I am not referring to programming languages etc), but sometimes I felt really stupid with the instructions. For example, the hypermedia part was really hard to understand, plus there wasn't much information or help on that in internet. Also, that part kind of felt Still, I think that the database exercises were well informed and had all the needed information in there. Api implementation part was also clear!
+Because almost everything was new to me, sometimes it was hard to recognize if it is the lack of knowledge, or lack of instructions. I do not know if some assignments expected prior knowledge (I am not referring to programming languages etc), but sometimes I felt really stupid with the instructions. For example, the hypermedia part was really hard to understand, plus there wasn't much information or help on that in internet. Also, that part kind of felt stiff, I think that the database exercises were well informed and had all the needed information in there. Api implementation part was also clear!
 
-I really liked how the grading criteria was easily seen and it helped the process to do right things to our project.
+I really liked how the grading criteria was easily seen and it helped the process to do right things to our project. I think the grading sessions were so important. Because all of us did this the first time, we simply did not have knowledge of this topic. When we get comments and improvement ideas, it motivates to continue and make the project even better.
 
 Myself, I did not take a big part of the authentication part (where we used pouta), but I definitely understood that it was really though to get working. Plus, I don't have idea how we should add that part to our project. It kinda felt really separated from earlier exercises? 
 
 I think that the first three exercises really complimented each other. When I am thinking those in retrospect, those worked well, because we (should) have had a "clear" idea what our database model is and start building that vision.
 
-The F2F meetings were really good and I really liked them. We could ask if something was unclear, rather than reading a feedback and misunderstanding everything. 
+The F2F meetings were really good and I really liked them. We could ask if something was unclear, rather than reading afeedback and misunderstanding everything. 
 
+Overall, I think that this course gave me a good idea of backend & frontend implementation, and I definitely can use this information later on my studies :) When implementing the client, everything started to make sense, and it was delightful to see everything working :)
+
+About AI use, at the same time some courses encourage to use as much AI as possible to make more complex systems, and others doesn't. I understand that we need to know what we are doing, but sometimes it feels a bit outdated to have this strict pov.
 
 ---
 
@@ -161,15 +166,15 @@ The F2F meetings were really good and I really liked them. We could ask if somet
 
 ---
 
-I have used the Microsoft Copilot in assignments and especially in the last task, where deploying the client.
+I have used the Microsoft Copilot in assignments and especially in the last task, where deploying the client. Also I prompted how I should implement certain parts and especially when generating tests for our api and models. When trying to implement the hypermedia part, I asked a lot from copilot, but it did not know how to implement it.
 
 ---
 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|Doing the tests||6h| 
-|Reflection and feedback||1h| 
-|Implementing the client||| 
-|Using linting tools||| 
-|||| 
+|Doing tests||8h| 
+|Reflection and feedback||1h 15min| 
+|Implementing the client|24h|| 
+|Using linting tools|4h|| 
+|Models update||10h| 
