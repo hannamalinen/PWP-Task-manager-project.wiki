@@ -373,7 +373,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |:------: |:----------:|:----------------:|
 |Client description|Hanna Malinen|2h| 
 |Client implementation|Hanna Malinen|22h| 
-|Client implementation|Anna Vaara|| 
+|Client implementation|Anna Vaara|35h| 
 |Client implementation|Oona Holma|15h| 
 |Auxiliary service description|Petra Vaaraniemi|2h| 
 |Auxiliary service implementation|Petra Vaaraniemi|15h| 
