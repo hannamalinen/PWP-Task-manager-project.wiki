@@ -166,7 +166,7 @@ About AI use, at the same time some courses encourage to use as much AI as possi
 
 ---
 
-I have used the Microsoft Copilot in assignments and especially in the last task, where deploying the client. Also I prompted how I should implement certain parts and especially when generating tests for our api and models. When trying to implement the hypermedia part, I asked a lot from copilot, but it did not know how to implement it.
+I have used the Microsoft Copilot in assignments and especially in the last task, where deploying the client. Also I prompted how I should implement certain parts and especially when generating tests for our api and models. When trying to implement the hypermedia part, I asked a lot from copilot, but it did not know how to implement it. I do not know how would I manage this course without copilot.
 
 ---
 
@@ -178,3 +178,5 @@ I have used the Microsoft Copilot in assignments and especially in the last task
 |Implementing the client|24h|| 
 |Using linting tools|4h|| 
 |Models update||10h| 
+|last deliverable||35h| 
+|database update||8h| 
