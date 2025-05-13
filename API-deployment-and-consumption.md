@@ -93,10 +93,10 @@ Provide a use case diagram of your application. For each case, specify which is 
 |:------: |:----------:|:----------------:|
 |Create/delete groups|GroupCollection, GroupItem|POST /api/groups/, DELETE /api/groups/<group_id>/| 
 |Create/delete users|UserCollection, UserItem|POST /api/users/, DELETE /api/users/<user_id>/| 
-|Add/remove group users|UserToGroup|POST, DELETE /api/groups/<group_id>/user/| 
+|Update/remove group users|UserToGroup|DELETE, PUT /api/groups/<group_id>/users/<string:unique_user>/| 
 |Create/edit/delete/view tasks|GroupTaskCollection, GroupTaskItem|POST, PUT, DELETE, GET /api/groups/<group_id>/tasks/|
 |Mark task completed|GroupTaskItem|PUT /api/groups/<group_id>/tasks/<unique_task>/| 
-|View group members of group|GroupMembers|GET /api/groups/<group_id>/members/|
+|View and add group members|GroupUsers|GET, POST /api/groups/<group_id>/users/<string:unique_user>|
 |View all users|UserCollection|GET /api/users/|
 |View a spesific group|GroupItem|GET /api/groups/<group_id>/|
 ||||
