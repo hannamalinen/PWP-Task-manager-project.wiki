@@ -141,7 +141,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 The face-to-face meetings were helpful, as they provided comprehensive feedback on the work and gave an opportunity to ask questions if something was unclear.
 
-The exercises were nice at first, and I learned from them. However, I didn’t like that for some exercises you had to ask the teacher for a file, as this slowed down the progress. On the other hand, this could have been done by telling people right at the beginning of the exercise that a file was needed, so that they would have noticed it as soon as they started doing the exercise in question and not only when they were doing the task in question.
+The exercises were nice and I learned from them. However, I didn’t like that for some exercises you had to ask the teacher for a file, as this slowed down the progress. On the other hand, this could have been done by telling people right at the beginning of the exercise that a file was needed, so that they would have noticed it as soon as they started doing the exercise in question and not only when they were doing the task in question.
 
 ---
 
